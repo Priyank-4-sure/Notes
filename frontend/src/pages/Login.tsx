@@ -77,7 +77,7 @@ export default function Login() {
             type="text"
             required
             autoComplete="username"
-            placeholder="Enter your username"
+            placeholder="johndoe"
             value={form.username}
             onChange={handleChange}
             disabled={loading}
@@ -96,7 +96,7 @@ export default function Login() {
             type="password"
             required
             autoComplete="current-password"
-            placeholder="••••••••"
+            placeholder="........"
             value={form.password}
             onChange={handleChange}
             disabled={loading}
@@ -133,6 +133,9 @@ export default function Login() {
           >
             Create account
           </Link>
+        </p>
+        <p className="mt-3 text-center text-xs text-slate-500 dark:text-slate-400">
+          Recruiters can sign in using the example credentials shown above.
         </p>
       </form>
     </div>
